@@ -39,9 +39,9 @@
 
 ### Topics Overview
 
-1. JSX (syntax, attributes, children)
+1. JSX (syntax, attributes)
 
-2. Components & Props (functional components, typing props)
+2. Components & Props (functional components, typing props, children)
 
 3. State Management & Effects (useState/useEffect patterns, cleanup, dependencies)
 
@@ -70,7 +70,6 @@ G2H. Tooling (Vite, ESLint, Prettier, folder structure)
 - Understand JSX as syntax and structure, aka "read" JSX
 - Relationship between JSX, what is returned, and how it renders
 - Interpolation & conditional rendering
-- Children
 
 #### Session 2: Components & Props
 
