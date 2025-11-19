@@ -1,8 +1,8 @@
 import "./App.css";
 
 const colors = {
-  red: "#ff1200",
-  blue: "#2C2E33",
+  red: "red-400",
+  blue: "blue-400",
 };
 
 const name = "Eusebiu";
