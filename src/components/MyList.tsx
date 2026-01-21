@@ -34,35 +34,18 @@ export default function MyList() {
         )}
 
         {/* We have items */}
-        {items.filter(item=> item !== null)
-              .map((item, index) => (
-          <li className="bg-white p-4 flex-1" key={item.id}>
-            {`${item.text}`}
-            <input
-              className="bg-gray-200 ml-4 p-2"
-              placeholder={`Item ${item.id}`}
-            />
-          </li>
-        ))}
+        {items
+          .filter((item) => item !== null)
+          .map((item, index) => (
+            <li className="bg-white p-4 flex-1" key={item.id}>
+              {`${item.text}`}
+              <input
+                className="bg-gray-200 ml-4 p-2"
+                placeholder={`Item ${item.id}`}
+              />
+            </li>
+          ))}
       </ul>
     </div>
   );
-
-  //   function addItem() {
-  //     const id = crypto.randomUUID();
-  //     const newItem = { id, text: "New item" };
-  //     setItems((prev) => [newItem, ...prev]); // insert at top to show why index keys would break
-  //   }
-}
-{
-  /* <button className="bg-blue-500 text-white rounded-xl p-3" onClick={addItem}>
-        Add Item to the Top
-      </button> */
-}
-
-{
-  /* <input
-              className="bg-gray-200 ml-4 p-2"
-              placeholder={`Item ${item.id}`}
-            /> */
 }
