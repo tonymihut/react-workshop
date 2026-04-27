@@ -1,0 +1,50 @@
+@import "tailwindcss";
+
+:root {
+  color-scheme: light;
+  --bg: #f3efe7;
+  --panel: rgba(255, 255, 255, 0.78);
+  --surface: #fffaf2;
+  --text: #1f2937;
+  --muted: #6b7280;
+  --border: rgba(148, 163, 184, 0.28);
+  --accent: #d97706;
+  --danger: #b91c1c;
+  --danger-soft: #fee2e2;
+  --shadow: rgba(15, 23, 42, 0.18);
+}
+
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --bg: #16181d;
+  --panel: rgba(30, 33, 40, 0.88);
+  --surface: #22262d;
+  --text: #f3f4f6;
+  --muted: #9ca3af;
+  --border: rgba(148, 163, 184, 0.2);
+  --accent: #f59e0b;
+  --danger: #fecaca;
+  --danger-soft: rgba(153, 27, 27, 0.22);
+  --shadow: rgba(0, 0, 0, 0.45);
+}
+
+body {
+  margin: 0;
+  font-family:
+    "Inter",
+    "Segoe UI",
+    sans-serif;
+  background:
+    radial-gradient(circle at top, rgba(245, 158, 11, 0.16), transparent 35%),
+    linear-gradient(180deg, rgba(255, 255, 255, 0.05), transparent 30%),
+    var(--bg);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+button,
+input {
+  font: inherit;
+}

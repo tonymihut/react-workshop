@@ -146,12 +146,12 @@ G2H. Tooling (Vite, ESLint, Prettier, folder structure)
 
 ### Resources
 
-- React Docs: https://react.dev/ (legacy: https://reactjs.org/)
-- Thinking in React: https://react.dev/learn/thinking-in-react
-- MDN: https://developer.mozilla.org/
-- ESLint: https://eslint.org/
-- Prettier: https://prettier.io/
-- React Testing Library: https://testing-library.com/docs/react-testing-library/intro/
+- React Docs: <https://react.dev/> (legacy: <https://reactjs.org/>)
+- Thinking in React: <https://react.dev/learn/thinking-in-react>
+- MDN: <https://developer.mozilla.org/>
+- ESLint: <https://eslint.org/>
+- Prettier: <https://prettier.io/>
+- React Testing Library: <https://testing-library.com/docs/react-testing-library/intro/>
 - Blogs: Kent C. Dodds, Dave Ceddia, Overreacted.io
 
 ---
